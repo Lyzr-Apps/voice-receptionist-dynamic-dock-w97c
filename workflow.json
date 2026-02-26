@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer/Owner Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "voice_receptionist",
+      "type": "Agent",
+      "label": "Voice Receptionist Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "dashboard_assistant",
+      "type": "Agent",
+      "label": "Dashboard Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_1",
+      "type": "Output",
+      "label": "Call Handled",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "output_2",
+      "type": "Output",
+      "label": "Insight Delivered",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "voice_receptionist"
+    },
+    {
+      "source": "input_node",
+      "target": "dashboard_assistant"
+    },
+    {
+      "source": "voice_receptionist",
+      "target": "output_1"
+    },
+    {
+      "source": "dashboard_assistant",
+      "target": "output_2"
+    }
+  ]
+}

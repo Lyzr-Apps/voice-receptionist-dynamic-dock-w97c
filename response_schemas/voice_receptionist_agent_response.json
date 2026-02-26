@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "699fce8d3d3c6a57cbda065b",
+  "description": "Handles inbound customer calls with a friendly, sales-oriented tone. Answers common questions using the business knowledge base (FAQs, hours, policies, products). Collects appointment details and books via Google Calendar.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

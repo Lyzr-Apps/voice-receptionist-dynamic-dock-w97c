@@ -1,0 +1,18 @@
+{
+  "agent_id": "699fce8d3d3c6a57cbda065b",
+  "agent_name": "Voice Receptionist Agent",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "schema": {
+    "response_text": "string",
+    "action_taken": "string",
+    "appointment_details": {
+      "customer_name": "string",
+      "date": "string",
+      "time": "string",
+      "status": "string"
+    },
+    "call_summary": "string"
+  }
+}

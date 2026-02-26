@@ -1,0 +1,34 @@
+{
+  "agent_name": "Dashboard Assistant Agent",
+  "agent_id": "699fce9f59ac0da4094a9f04",
+  "description": "Text-based chat agent on the management dashboard. Helps business owner query call logs, get insights on common questions, and manage business knowledge.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "insights": [
+      {
+        "title": "string",
+        "detail": "string",
+        "metric": "string"
+      }
+    ],
+    "suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "The assistant response message",
+    "insights": [
+      {
+        "title": "sample string",
+        "detail": "sample string",
+        "metric": "sample string"
+      }
+    ],
+    "suggestions": [
+      "sample string"
+    ]
+  }
+}

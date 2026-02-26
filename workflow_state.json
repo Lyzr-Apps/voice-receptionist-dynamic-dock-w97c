@@ -1,0 +1,29 @@
+{
+  "agents": {
+    "voice_receptionist": {
+      "agent_id": "699fce8d3d3c6a57cbda065b",
+      "name": "Voice Receptionist Agent",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "699fce68f572c99c0ffb757c",
+      "has_voice": true,
+      "tools": [
+        "GOOGLECALENDAR_CREATE_EVENT",
+        "GOOGLECALENDAR_FIND_FREE_SLOTS",
+        "GOOGLECALENDAR_LIST_CALENDARS",
+        "GOOGLECALENDAR_FIND_EVENT"
+      ]
+    },
+    "dashboard_assistant": {
+      "agent_id": "699fce9f59ac0da4094a9f04",
+      "name": "Dashboard Assistant Agent",
+      "type": "text",
+      "has_knowledge_base": true,
+      "rag_id": "699fce68f572c99c0ffb757c"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699fce68f572c99c0ffb757c",
+    "name": "VoiceDesk Business FAQs"
+  }
+}

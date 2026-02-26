@@ -1,0 +1,18 @@
+{
+  "agent_id": "699fce9f59ac0da4094a9f04",
+  "agent_name": "Dashboard Assistant Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string",
+    "insights": [
+      {
+        "title": "string",
+        "detail": "string",
+        "metric": "string"
+      }
+    ],
+    "suggestions": ["string"]
+  }
+}
